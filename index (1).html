@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujedinjene porodice bez doma</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #2c3e50, #4ca1af);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero img {
+  width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.story {
+  max-width: 800px;
+  margin: auto;
+  padding: 30px;
+  font-size: 18px;
+  line-height: 1.7;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.donate {
+  display: block;
+  margin: 30px auto;
+  background: #e74c3c;
+  color: white;
+  padding: 15px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate:hover {
+  background: #c0392b;
+}
+
+footer {
+  margin-top: 50px;
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Ujedinjene porodice bez doma</h1>
+  <p>Zajedno možemo stvoriti sigurniji dom za sve</p>
+</header>
+
+<div class="hero">
+  <img src="https://cdn.pixabay.com/photo/2017/01/31/13/14/house-2029367_1280.png" alt="Kuća sa srcem">
+</div>
+
+<div class="story">
+  <p>
+    U ovom teškom i lošem vremenu svi čeznemo za nečim. Neko za putovanjem,
+    neko za novcem, neko za zdravljem ili srećom.
+  </p>
+
+  <p>
+    Ja i moja žena imamo ćerkicu i živimo kao podstanari. Najviše bismo voleli
+    da naša ćerkica ne mora da strepi od toga da izgubi krov nad glavom.
+  </p>
+
+  <p>
+    Ovim sajtom želimo da pokrenemo inicijativu — da se svi mi koji čeznemo
+    za domom ujedinimo i pokušamo zajedno da pomognemo jedni drugima.
+  </p>
+
+  <p>
+    Verujemo da zajedništvo može promeniti sudbine.
+  </p>
+
+  <button class="donate" onclick="donate()">
+    Doniraj ❤️
+  </button>
+</div>
+
+<footer>
+  © 2026 Ujedinjene porodice bez doma
+</footer>
+
+<script>
+function donate() {
+  window.location.href = "https://paypal.me/imeNaloga";
+}
+</script>
+
+</body>
+</html>
